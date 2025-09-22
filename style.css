@@ -1,0 +1,20 @@
+h1{
+    color: red;
+}
+/* class aur id me antar 
+for css-- class ko call karne ke liye .  lgakar karte hai
+id ko call karne ke luye # lagakar karte hai
+class ko hum repeat kar skte hai id unique hoti hai
+# >> . >> tag>> * > this is the preference order */ 
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    line-height: 1;
+    text-decoration: dashed;
+    text-shadow: 5px 14px black;
+}
+.bg{
+    width: 300px;
+    height: 150px;
+    box-shadow: 10px 20px 0px black;
+}
